@@ -1,0 +1,7 @@
+
+# New dependencies for improvements
+paramiko>=3.0.0  # SSH support for agent deployment
+cryptography>=41.0.0  # Encryption for session management
+matplotlib>=3.6.0  # Bandwidth graphs
+plyer>=2.1  # Desktop notifications (optional)
+wmi>=1.5.1; sys_platform == 'win32'  # Windows WMI support
